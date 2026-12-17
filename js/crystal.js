@@ -388,7 +388,7 @@
     panel.setAttribute("aria-labelledby", "tab-" + c.id);
     panel.classList.remove("swap"); void panel.offsetWidth; panel.classList.add("swap");
     const esc = (v) => String(v).replace(/[&<>"']/g, (x) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[x]));
-    const lists = (c.lists || []).map((l) => `<div class="ch-list"><p class="ch-list-h mono">${esc(l.label)}</p><ul>${l.items.map(([h, d]) => `<li><b>${esc(h)}</b>${d ? `<span> — ${esc(d)}</span>` : ""}</li>`).join("")}</ul></div>`).join("");
+    const lists = (c.lists || []).map((l) => `<div class="ch-list${l.label ? "" : " plain"}">${l.label ? `<p class="ch-list-h mono">${esc(l.label)}</p>` : ""}<ul>${l.items.map(([h, d]) => `<li><b>${esc(h)}</b>${d ? `<span> — ${esc(d)}</span>` : ""}</li>`).join("")}</ul></div>`).join("");
     const closing = c.closing ? `<div class="ch-close"><p class="ch-list-h mono">${esc(c.closing.label)}</p><p class="serif">${esc(c.closing.text)}</p></div>` : "";
     panel.innerHTML = `<p class="ch-index mono">CHAPTER ${esc(c.index)} — ${esc(c.label.toUpperCase())}</p><h3>${esc(c.title)}</h3>${c.body.map((t) => `<p>${esc(t)}</p>`).join("")}${lists}${closing}`;
     if (prog) prog.style.setProperty("--off", String(350 - (i / (SK.chapters.length - 1)) * 350));

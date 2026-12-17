@@ -441,12 +441,31 @@ SK.chapters = [
     "index": "I",
     "title": "From curiosity to intelligent systems",
     "body": [
-      "My journey into AI began with a question: How does technology make the seemingly impossible possible? I wanted to understand the intelligence behind it, the engineering that makes it work, and the security required to make it dependable. That curiosity evolved into a larger ambition: to build useful, product-oriented systems that solve real problems, scale to serve people and earn trust through thoughtful engineering.",
-      "I started with the foundations of machine learning — working with data, identifying patterns and understanding how models learn — through internships at InternshipStudio and Talent-Trek. This foundation expanded into deep learning, NLP and computer vision, alongside AI/ML specialization through TiHAN, IIT Hyderabad.",
-      "As my interests moved beyond models, I became increasingly drawn to the software systems that bring intelligence into applications. Working with Python, FastAPI and REST APIs introduced me to backend engineering, application architecture and the integration of intelligent capabilities into functional software.",
-      "At Tachyon Technologies, this progression expanded into AI engineering, cloud applications and agentic systems across Microsoft Azure and AWS. My focus grew from individual models to the broader engineering ecosystem — connecting models, agents, tools, APIs, cloud infrastructure and security considerations into cohesive applications.",
-      "The direction ahead: engineering intelligent systems that are not only capable, but useful, secure, reliable and built with real-world scale in mind."
-    ]
+      "My journey into AI began with a question: How does technology make the seemingly impossible possible? I wanted to understand the intelligence behind it, the engineering that makes it work, and the security required to make it dependable. That curiosity evolved into a larger ambition: to build useful, product-oriented systems that solve real problems, scale to serve people and earn trust through thoughtful engineering."
+    ],
+    "lists": [
+      {
+        "label": "",
+        "items": [
+          [
+            "Foundations",
+            "machine learning with data, patterns and how models learn, through internships at InternshipStudio and Talent-Trek; expanded into deep learning, NLP and computer vision, with AI/ML specialization through TiHAN, IIT Hyderabad."
+          ],
+          [
+            "Software systems",
+            "Python, FastAPI and REST APIs led to backend engineering, application architecture and integrating intelligent capabilities into functional software."
+          ],
+          [
+            "At Tachyon Technologies",
+            "AI engineering, cloud applications and agentic systems across Microsoft Azure and AWS — connecting models, agents, tools, APIs, cloud infrastructure and security into cohesive applications."
+          ]
+        ]
+      }
+    ],
+    "closing": {
+      "label": "THE DIRECTION AHEAD",
+      "text": "Engineering intelligent systems that are not only capable, but useful, secure, reliable and built with real-world scale in mind."
+    }
   },
   {
     "id": "deepdive",
@@ -454,9 +473,30 @@ SK.chapters = [
     "index": "II",
     "title": "Understanding what makes intelligent systems work",
     "body": [
-      "I’m drawn to the layers beneath the interface — how systems are architected, how components and dependencies interact, where limitations emerge and what becomes possible when technologies work together. I’m particularly curious about how AI agents reason, orchestrate tools, operate within identity and permission boundaries, and become more reliable through evaluation, tracing and observability.",
-      "That curiosity extends across AI and machine learning, agentic systems and MCP, AI security and cybersecurity, full-stack engineering, and cloud-native architecture across Microsoft Azure and AWS. It also reaches into computer vision, from image processing with OpenCV to deep learning architectures such as CNNs and object detection with YOLO.",
-      "What interests me most is not just learning individual technologies, but understanding their underlying mechanisms, engineering trade-offs and integration points — and how they come together to form intelligent, secure and dependable applications."
+      "I’m drawn to the layers beneath the interface — how systems are architected, how components and dependencies interact, where limitations emerge and what becomes possible when technologies work together."
+    ],
+    "lists": [
+      {
+        "label": "",
+        "items": [
+          [
+            "AI agents",
+            "how they reason, orchestrate tools, operate within identity and permission boundaries, and become more reliable through evaluation, tracing and observability."
+          ],
+          [
+            "Breadth",
+            "AI and machine learning, agentic systems and MCP, AI security and cybersecurity, full-stack engineering, and cloud-native architecture across Microsoft Azure and AWS."
+          ],
+          [
+            "Computer vision",
+            "image processing with OpenCV, deep learning architectures such as CNNs, and object detection with YOLO."
+          ],
+          [
+            "What interests me most",
+            "understanding underlying mechanisms, engineering trade-offs and integration points, and how they form intelligent, secure and dependable applications."
+          ]
+        ]
+      }
     ]
   },
   {
@@ -465,9 +505,30 @@ SK.chapters = [
     "index": "III",
     "title": "Think beyond the abstraction. Understand the system.",
     "body": [
-      "I’m naturally inclined to look beneath the surface. When I encounter a new framework, technology or architectural pattern, I want to understand what happens internally, why certain design decisions were made, what trade-offs they introduce and where alternative approaches might work better. I learn through experimentation — building, testing assumptions, examining failures and refining what I create.",
-      "My approach to engineering is guided by a simple principle: progress is measured by better solutions, not more code. I value questioning defaults, reducing unnecessary complexity, choosing technologies with intent and accounting for security, reliability, failure scenarios and architectural trade-offs.",
-      "I believe strong engineering comes from combining technical depth with independent thinking — staying curious, challenging assumptions and continuously improving the way systems are designed and built."
+      "I’m naturally inclined to look beneath the surface — to understand what happens internally in a new framework, technology or architectural pattern, why design decisions were made and what trade-offs they introduce."
+    ],
+    "lists": [
+      {
+        "label": "",
+        "items": [
+          [
+            "Learn by building",
+            "experimenting, testing assumptions, examining failures, refining what I create and asking where alternative approaches might work better."
+          ],
+          [
+            "Guiding principle",
+            "progress is measured by better solutions, not more code."
+          ],
+          [
+            "Engineering values",
+            "questioning defaults, reducing unnecessary complexity, choosing technologies with intent and accounting for security, reliability, failure scenarios and architectural trade-offs."
+          ],
+          [
+            "Belief",
+            "strong engineering combines technical depth with independent thinking — staying curious, challenging assumptions and continuously improving how systems are designed and built."
+          ]
+        ]
+      }
     ]
   },
   {
@@ -476,10 +537,22 @@ SK.chapters = [
     "index": "IV",
     "title": "Expanding the boundaries of how I build and engineer",
     "body": [
-      "My next direction is to strengthen the ability to take an idea from concept to a dependable application — bringing together models, interfaces, backend systems, security and cloud infrastructure. I’m interested in how AI-assisted development, intelligent automation and evolving engineering workflows can reduce complexity, accelerate execution and improve the quality of what we build. For me, progress is not about adopting every new technology; it is about recognising what genuinely adds value and applying it with purpose.",
-      "My curiosity also extends beyond software engineering. I’m interested in cybersecurity, finance, economics, design and emerging technologies — particularly how innovation influences businesses, transforms markets and changes the way people interact with technology."
+      "My next direction is to strengthen the ability to take an idea from concept to a dependable application — bringing together models, interfaces, backend systems, security and cloud infrastructure."
     ],
     "lists": [
+      {
+        "label": "",
+        "items": [
+          [
+            "Better ways of building",
+            "AI-assisted development, intelligent automation and evolving workflows can reduce complexity, accelerate execution and improve quality — progress is recognising what genuinely adds value and applying it with purpose, not adopting every new technology."
+          ],
+          [
+            "Beyond software",
+            "cybersecurity, finance, economics, design and emerging technologies — and how innovation influences businesses, transforms markets and changes the way people interact with technology."
+          ]
+        ]
+      },
       {
         "label": "AREAS I’M ACTIVELY EXPLORING",
         "items": [
