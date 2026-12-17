@@ -779,3 +779,6 @@ html.menu-open{overflow:hidden}
 @media (max-width:760px){.foot-row{flex-direction:column;align-items:flex-start}.foot-legal{flex-direction:column}}
 .signal-row b .cyc>span{font:inherit;letter-spacing:inherit;color:inherit;text-transform:none;display:block;margin:0;padding:0}
 .signal-row b .cyc{font:inherit;letter-spacing:inherit;color:inherit;line-height:inherit}
+
+.foot-loc{flex-wrap:wrap;border-radius:22px;line-height:1.5;row-gap:.2rem}
+@media (max-width:760px){.foot-legal{padding-right:3.6rem}}
